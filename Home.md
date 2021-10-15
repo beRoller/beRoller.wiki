@@ -70,7 +70,7 @@ $('input[data-drupal-selector="billwerk-checkout-form"]').on(onClick)
 ```javascript
 // For Submit to Next Page
 var url = window.location.href;
-var cartURL = /barnes4wd\.com\/view_cart\.asp/g.test(url)
+var cartURL = /URL/g.test(url)
 var params;
 if (cartURL) {
     var data = "promo=code";
