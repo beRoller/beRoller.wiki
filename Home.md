@@ -110,6 +110,33 @@ if (cartURL) {
 document.querySelector(`.remove-promo`).click()
 ```
 
+# Apply with Modal show
+```javascript
+try {
+  const _ = `#couponcode, [name="redeemableCode"]`
+  document.querySelector(_).dispatchEvent(new Event('input', { bubbles: true }));
+  document.querySelector(_).dispatchEvent(new Event('keyup'));
+  document.querySelector(_).dispatchEvent(new Event('blur'));
+  document.querySelector(_).dispatchEvent(new Event('focus'));
+} catch (__) {}
+
+document.querySelector(`[value="Apply"], #applyRedeemableButton`).click()
+
+try {
+  setTimeout(() => {
+    document.querySelector(`.swal2-confirm.button`).click()
+  }, 2500)
+} catch (__) {}
+
+// Remove Code
+document.querySelector(`.cart-total-label a`).click()
+
+// Pre Apply
+if(jQuery(`body:not(:has(#couponcode, [name="redeemableCode"])) [data-test="redeemable-label"]`).length) {
+  document.querySelector(`[data-test="redeemable-label"]`).click()
+}
+```
+
 # Shopify
 ```javascript 
 // Iject item to cart 
