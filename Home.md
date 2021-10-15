@@ -6,7 +6,7 @@ document.head.appendChild(jquery);
 ```
 
 # Submit Click
-```
+```javascript
 const _ = ``
 document.querySelector(_).dispatchEvent(new Event('input', { bubbles: true }));
 document.querySelector(_).dispatchEvent(new Event('keyup'));
