@@ -27,7 +27,7 @@ setTimeout(() => {
   $(``).click();
 }, 500)
 ```
-# onClick Detection
+# onClick Check
 ```javascript
 // Default
 $(`button`).on('click', () => {
