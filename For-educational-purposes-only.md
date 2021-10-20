@@ -140,7 +140,7 @@ if(jQuery(`body:not(:has(#couponcode, [name="redeemableCode"])) [data-test="rede
 # Shopify
 ```javascript 
 // Iject item to cart 
-shopifylink/products.json
+// ShopifyLink/products.json
 jQuery.post('/cart/add.js', {
   quantity: 1,
   id: 32535120740449
